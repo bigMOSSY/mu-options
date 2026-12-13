@@ -1,0 +1,214 @@
+{
+  "ticker": "MU",
+  "trading_day": "2026-12-11",
+  "cboe_as_of": "2026-12-11T15:59:59",
+  "generated_utc": "2026-12-13T23:49:52Z",
+  "underlying_price": 764.6891,
+  "underlying_change_pct": null,
+  "iv30": 78.724,
+  "iv30_change": 0.0,
+  "all_expiries": {
+    "contracts": 12084,
+    "expiries": 27,
+    "call_volume": 780122,
+    "put_volume": 600035,
+    "put_call_volume": 0.77,
+    "call_open_interest": 2145666,
+    "put_open_interest": 1811040,
+    "put_call_open_interest": 0.84
+  },
+  "horizons": [
+    {
+      "horizon": "1 day",
+      "target_days": 1,
+      "expiry": "2026-12-14",
+      "days_to_expiry": 3,
+      "call_volume": 96261,
+      "put_volume": 63777,
+      "put_call_volume": 0.66,
+      "call_open_interest": 26599,
+      "put_open_interest": 19172,
+      "put_call_open_interest": 0.72,
+      "atm_strike": 765.0,
+      "atm_iv_pct": 59.2,
+      "implied_move_straddle": 33.33,
+      "implied_move_straddle_pct": 4.4,
+      "one_sd_move": 41.06,
+      "one_sd_move_pct": 5.4,
+      "busiest_call_by_volume": {
+        "strike": 800.0,
+        "volume": 14474,
+        "open_interest": 5299
+      },
+      "busiest_put_by_volume": {
+        "strike": 700.0,
+        "volume": 7111,
+        "open_interest": 913
+      },
+      "biggest_call_open_interest": {
+        "strike": 800.0,
+        "volume": 14474,
+        "open_interest": 5299
+      },
+      "biggest_put_open_interest": {
+        "strike": 675.0,
+        "volume": 922,
+        "open_interest": 1628
+      }
+    },
+    {
+      "horizon": "1 week",
+      "target_days": 7,
+      "expiry": "2026-12-18",
+      "days_to_expiry": 7,
+      "call_volume": 73953,
+      "put_volume": 78925,
+      "put_call_volume": 1.07,
+      "call_open_interest": 376744,
+      "put_open_interest": 362569,
+      "put_call_open_interest": 0.96,
+      "atm_strike": 765.0,
+      "atm_iv_pct": 103.5,
+      "implied_move_straddle": 87.4,
+      "implied_move_straddle_pct": 11.4,
+      "one_sd_move": 109.65,
+      "one_sd_move_pct": 14.3,
+      "busiest_call_by_volume": {
+        "strike": 900.0,
+        "volume": 9058,
+        "open_interest": 13379
+      },
+      "busiest_put_by_volume": {
+        "strike": 420.0,
+        "volume": 27506,
+        "open_interest": 6714
+      },
+      "biggest_call_open_interest": {
+        "strike": 1000.0,
+        "volume": 7881,
+        "open_interest": 15661
+      },
+      "biggest_put_open_interest": {
+        "strike": 600.0,
+        "volume": 1843,
+        "open_interest": 11945
+      }
+    },
+    {
+      "horizon": "1 month",
+      "target_days": 30,
+      "expiry": "2027-01-08",
+      "days_to_expiry": 28,
+      "call_volume": 3127,
+      "put_volume": 1746,
+      "put_call_volume": 0.56,
+      "call_open_interest": 11078,
+      "put_open_interest": 8219,
+      "put_call_open_interest": 0.74,
+      "atm_strike": 765.0,
+      "atm_iv_pct": 79.5,
+      "implied_move_straddle": 133.6,
+      "implied_move_straddle_pct": 17.5,
+      "one_sd_move": 168.39,
+      "one_sd_move_pct": 22.0,
+      "busiest_call_by_volume": {
+        "strike": 850.0,
+        "volume": 274,
+        "open_interest": 117
+      },
+      "busiest_put_by_volume": {
+        "strike": 750.0,
+        "volume": 144,
+        "open_interest": 116
+      },
+      "biggest_call_open_interest": {
+        "strike": 1000.0,
+        "volume": 86,
+        "open_interest": 649
+      },
+      "biggest_put_open_interest": {
+        "strike": 500.0,
+        "volume": 37,
+        "open_interest": 779
+      }
+    },
+    {
+      "horizon": "6 months",
+      "target_days": 182,
+      "expiry": "2027-06-17",
+      "days_to_expiry": 188,
+      "call_volume": 3675,
+      "put_volume": 6383,
+      "put_call_volume": 1.74,
+      "call_open_interest": 167625,
+      "put_open_interest": 157469,
+      "put_call_open_interest": 0.94,
+      "atm_strike": 760.0,
+      "atm_iv_pct": 65.2,
+      "implied_move_straddle": 279.18,
+      "implied_move_straddle_pct": 36.5,
+      "one_sd_move": 357.57,
+      "one_sd_move_pct": 46.8,
+      "busiest_call_by_volume": {
+        "strike": 1240.0,
+        "volume": 551,
+        "open_interest": 478
+      },
+      "busiest_put_by_volume": {
+        "strike": 500.0,
+        "volume": 799,
+        "open_interest": 6634
+      },
+      "biggest_call_open_interest": {
+        "strike": 1000.0,
+        "volume": 102,
+        "open_interest": 5549
+      },
+      "biggest_put_open_interest": {
+        "strike": 600.0,
+        "volume": 219,
+        "open_interest": 9392
+      }
+    },
+    {
+      "horizon": "1 year",
+      "target_days": 365,
+      "expiry": "2027-12-17",
+      "days_to_expiry": 371,
+      "call_volume": 1147,
+      "put_volume": 1084,
+      "put_call_volume": 0.95,
+      "call_open_interest": 98756,
+      "put_open_interest": 71439,
+      "put_call_open_interest": 0.72,
+      "atm_strike": 760.0,
+      "atm_iv_pct": 62.4,
+      "implied_move_straddle": 370.52,
+      "implied_move_straddle_pct": 48.5,
+      "one_sd_move": 480.96,
+      "one_sd_move_pct": 62.9,
+      "busiest_call_by_volume": {
+        "strike": 1000.0,
+        "volume": 184,
+        "open_interest": 1143
+      },
+      "busiest_put_by_volume": {
+        "strike": 700.0,
+        "volume": 265,
+        "open_interest": 1082
+      },
+      "biggest_call_open_interest": {
+        "strike": 5.0,
+        "volume": 0,
+        "open_interest": 6237
+      },
+      "biggest_put_open_interest": {
+        "strike": 40.0,
+        "volume": 2,
+        "open_interest": 6064
+      }
+    }
+  ],
+  "notes": "Cboe delayed data. Open interest is as of the prior day's close (OCC updates it each morning). Implied move = at-the-money straddle mid price; one_sd_move = price x ATM IV x sqrt(days/365).",
+  "source_url": "https://cdn.cboe.com/api/global/delayed_quotes/options/MU.json"
+}
