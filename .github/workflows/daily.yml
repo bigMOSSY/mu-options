@@ -1,0 +1,36 @@
+name: Daily MU options summary
+
+on:
+  schedule:
+    # 22:30 UTC Mon-Fri = 5:30 PM ET, after the close
+    - cron: "30 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mu-options
+  cancel-in-progress: false
+
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the summary
+        run: python3 mu_options.py MU
+
+      - name: Save the summary
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add summary
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "MU options summary $(jq -r .trading_day summary/latest.json)"
+            git push
+          fi
