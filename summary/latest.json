@@ -1,663 +1,663 @@
 {
   "ticker": "MU",
-  "trading_day": "2026-12-11",
-  "cboe_as_of": "2026-12-11T15:59:59",
-  "generated_utc": "2026-12-14T00:01:29Z",
-  "underlying_price": 756.75,
-  "underlying_prev_close": 709.77,
-  "underlying_change_pct": 6.62,
-  "iv30": 78.724,
-  "iv30_change": 0.0,
+  "trading_day": "2026-12-15",
+  "cboe_as_of": "2026-12-15T10:54:19",
+  "generated_utc": "2026-12-15T16:09:37Z",
+  "underlying_price": 765.33,
+  "underlying_prev_close": 739.65,
+  "underlying_change_pct": 3.47,
+  "iv30": 77.763,
+  "iv30_change": -1.153,
   "all_expiries": {
-    "contracts": 12084,
+    "contracts": 11396,
     "expiries": 27,
-    "call_volume": 780122,
-    "put_volume": 600035,
-    "put_call_volume": 0.77,
-    "call_open_interest": 2145666,
-    "put_open_interest": 1811040,
-    "put_call_open_interest": 0.84
+    "call_volume": 148381,
+    "put_volume": 96630,
+    "put_call_volume": 0.65,
+    "call_open_interest": 2049826,
+    "put_open_interest": 1746710,
+    "put_call_open_interest": 0.85
   },
   "horizons": [
     {
       "horizon": "1 day",
       "target_days": 1,
-      "expiry": "2026-12-14",
-      "days_to_expiry": 3,
-      "call_volume": 96261,
-      "put_volume": 63777,
-      "put_call_volume": 0.66,
-      "call_open_interest": 26599,
-      "put_open_interest": 19172,
-      "put_call_open_interest": 0.72,
-      "atm_strike": 755.0,
-      "atm_iv_pct": 58.6,
-      "implied_move_straddle": 32.05,
-      "implied_move_straddle_pct": 4.2,
-      "one_sd_move": 40.23,
-      "one_sd_move_pct": 5.3,
+      "expiry": "2026-12-16",
+      "days_to_expiry": 1,
+      "call_volume": 89549,
+      "put_volume": 56742,
+      "put_call_volume": 0.63,
+      "call_open_interest": 37559,
+      "put_open_interest": 25180,
+      "put_call_open_interest": 0.67,
+      "atm_strike": 765.0,
+      "atm_iv_pct": 92.9,
+      "implied_move_straddle": 32.85,
+      "implied_move_straddle_pct": 4.3,
+      "one_sd_move": 37.2,
+      "one_sd_move_pct": 4.9,
       "top_call_open_interest": [
         {
           "strike": 800.0,
-          "volume": 14474,
-          "open_interest": 5299
+          "volume": 15814,
+          "open_interest": 6050
         },
         {
-          "strike": 790.0,
-          "volume": 4130,
-          "open_interest": 1674
+          "strike": 850.0,
+          "volume": 5110,
+          "open_interest": 2161
         },
         {
-          "strike": 795.0,
-          "volume": 2979,
-          "open_interest": 1210
+          "strike": 820.0,
+          "volume": 3615,
+          "open_interest": 1765
         }
       ],
       "top_put_open_interest": [
         {
-          "strike": 675.0,
-          "volume": 922,
-          "open_interest": 1628
+          "strike": 700.0,
+          "volume": 5062,
+          "open_interest": 1391
         },
         {
-          "strike": 680.0,
-          "volume": 1158,
-          "open_interest": 1073
+          "strike": 600.0,
+          "volume": 411,
+          "open_interest": 1302
         },
         {
-          "strike": 695.0,
-          "volume": 1395,
-          "open_interest": 958
+          "strike": 750.0,
+          "volume": 7373,
+          "open_interest": 1040
         }
       ],
       "top_call_volume": [
         {
           "strike": 800.0,
-          "volume": 14474,
-          "open_interest": 5299
+          "volume": 15814,
+          "open_interest": 6050
         },
         {
           "strike": 760.0,
-          "volume": 8836,
-          "open_interest": 685
+          "volume": 7455,
+          "open_interest": 553
         },
         {
-          "strike": 750.0,
-          "volume": 8297,
-          "open_interest": 961
+          "strike": 770.0,
+          "volume": 6806,
+          "open_interest": 1098
         }
       ],
       "top_put_volume": [
         {
-          "strike": 700.0,
-          "volume": 7111,
-          "open_interest": 913
+          "strike": 750.0,
+          "volume": 7373,
+          "open_interest": 1040
         },
         {
           "strike": 760.0,
-          "volume": 5884,
-          "open_interest": 147
+          "volume": 7132,
+          "open_interest": 428
         },
         {
-          "strike": 750.0,
-          "volume": 5655,
-          "open_interest": 508
+          "strike": 700.0,
+          "volume": 5062,
+          "open_interest": 1391
         }
       ],
-      "max_pain": 717.5,
+      "max_pain": 750.0,
       "skew": {
         "basis": "25-delta",
-        "put_strike": 730.0,
-        "put_iv_pct": 61.6,
-        "call_strike": 785.0,
-        "call_iv_pct": 57.2,
-        "put_minus_call_pts": 4.4
+        "put_strike": 737.5,
+        "put_iv_pct": 98.2,
+        "call_strike": 795.0,
+        "call_iv_pct": 89.9,
+        "put_minus_call_pts": 8.3
       },
       "odds": [
         {
-          "strike": 530.0,
-          "pct_from_price": -30.0,
-          "chance_above_pct": 99.1,
-          "chance_below_pct": 0.9
+          "strike": 535.0,
+          "pct_from_price": -30.1,
+          "chance_above_pct": 100.0,
+          "chance_below_pct": 0.0
         },
         {
-          "strike": 605.0,
-          "pct_from_price": -20.1,
-          "chance_above_pct": 99.4,
-          "chance_below_pct": 0.6
+          "strike": 612.5,
+          "pct_from_price": -20.0,
+          "chance_above_pct": 100.0,
+          "chance_below_pct": 0.0
         },
         {
-          "strike": 680.0,
-          "pct_from_price": -10.1,
-          "chance_above_pct": 95.4,
-          "chance_below_pct": 4.6
+          "strike": 690.0,
+          "pct_from_price": -9.8,
+          "chance_above_pct": 96.7,
+          "chance_below_pct": 3.3
         },
         {
-          "strike": 830.0,
-          "pct_from_price": 9.7,
-          "chance_above_pct": 3.8,
-          "chance_below_pct": 96.2
+          "strike": 840.0,
+          "pct_from_price": 9.8,
+          "chance_above_pct": 2.6,
+          "chance_below_pct": 97.4
         },
         {
-          "strike": 910.0,
-          "pct_from_price": 20.3,
-          "chance_above_pct": 0.4,
-          "chance_below_pct": 99.6
+          "strike": 920.0,
+          "pct_from_price": 20.2,
+          "chance_above_pct": 0.0,
+          "chance_below_pct": 100.0
         },
         {
-          "strike": 985.0,
-          "pct_from_price": 30.2,
-          "chance_above_pct": 1.2,
-          "chance_below_pct": 98.8
+          "strike": 995.0,
+          "pct_from_price": 30.0,
+          "chance_above_pct": 0.0,
+          "chance_below_pct": 100.0
         }
       ],
       "busiest_call_by_volume": {
         "strike": 800.0,
-        "volume": 14474,
-        "open_interest": 5299
+        "volume": 15814,
+        "open_interest": 6050
       },
       "busiest_put_by_volume": {
-        "strike": 700.0,
-        "volume": 7111,
-        "open_interest": 913
+        "strike": 750.0,
+        "volume": 7373,
+        "open_interest": 1040
       },
       "biggest_call_open_interest": {
         "strike": 800.0,
-        "volume": 14474,
-        "open_interest": 5299
+        "volume": 15814,
+        "open_interest": 6050
       },
       "biggest_put_open_interest": {
-        "strike": 675.0,
-        "volume": 922,
-        "open_interest": 1628
+        "strike": 700.0,
+        "volume": 5062,
+        "open_interest": 1391
       }
     },
     {
       "horizon": "1 week",
       "target_days": 7,
-      "expiry": "2026-12-18",
-      "days_to_expiry": 7,
-      "call_volume": 73953,
-      "put_volume": 78925,
-      "put_call_volume": 1.07,
-      "call_open_interest": 376744,
-      "put_open_interest": 362569,
-      "put_call_open_interest": 0.96,
-      "atm_strike": 755.0,
-      "atm_iv_pct": 103.7,
-      "implied_move_straddle": 86.75,
-      "implied_move_straddle_pct": 11.5,
-      "one_sd_move": 108.65,
-      "one_sd_move_pct": 14.4,
+      "expiry": "2026-12-21",
+      "days_to_expiry": 6,
+      "call_volume": 2273,
+      "put_volume": 1273,
+      "put_call_volume": 0.56,
+      "call_open_interest": 8351,
+      "put_open_interest": 5371,
+      "put_call_open_interest": 0.64,
+      "atm_strike": 765.0,
+      "atm_iv_pct": 101.9,
+      "implied_move_straddle": 81.18,
+      "implied_move_straddle_pct": 10.6,
+      "one_sd_move": 99.97,
+      "one_sd_move_pct": 13.1,
       "top_call_open_interest": [
-        {
-          "strike": 1000.0,
-          "volume": 7881,
-          "open_interest": 15661
-        },
-        {
-          "strike": 900.0,
-          "volume": 9058,
-          "open_interest": 13379
-        },
-        {
-          "strike": 800.0,
-          "volume": 8689,
-          "open_interest": 12576
-        }
-      ],
-      "top_put_open_interest": [
-        {
-          "strike": 600.0,
-          "volume": 1843,
-          "open_interest": 11945
-        },
-        {
-          "strike": 400.0,
-          "volume": 340,
-          "open_interest": 11843
-        },
-        {
-          "strike": 360.0,
-          "volume": 1,
-          "open_interest": 10567
-        }
-      ],
-      "top_call_volume": [
-        {
-          "strike": 900.0,
-          "volume": 9058,
-          "open_interest": 13379
-        },
-        {
-          "strike": 800.0,
-          "volume": 8689,
-          "open_interest": 12576
-        },
-        {
-          "strike": 1000.0,
-          "volume": 7881,
-          "open_interest": 15661
-        }
-      ],
-      "top_put_volume": [
-        {
-          "strike": 420.0,
-          "volume": 27506,
-          "open_interest": 6714
-        },
-        {
-          "strike": 170.0,
-          "volume": 9818,
-          "open_interest": 1274
-        },
-        {
-          "strike": 450.0,
-          "volume": 2719,
-          "open_interest": 3299
-        }
-      ],
-      "max_pain": 710.0,
-      "skew": {
-        "basis": "25-delta",
-        "put_strike": 692.5,
-        "put_iv_pct": 108.0,
-        "call_strike": 840.0,
-        "call_iv_pct": 100.9,
-        "put_minus_call_pts": 7.1
-      },
-      "odds": [
-        {
-          "strike": 530.0,
-          "pct_from_price": -30.0,
-          "chance_above_pct": 97.5,
-          "chance_below_pct": 2.5
-        },
-        {
-          "strike": 605.0,
-          "pct_from_price": -20.1,
-          "chance_above_pct": 90.5,
-          "chance_below_pct": 9.5
-        },
-        {
-          "strike": 680.0,
-          "pct_from_price": -10.1,
-          "chance_above_pct": 73.6,
-          "chance_below_pct": 26.4
-        },
         {
           "strike": 830.0,
-          "pct_from_price": 9.7,
-          "chance_above_pct": 23.3,
-          "chance_below_pct": 76.7
+          "volume": 46,
+          "open_interest": 643
         },
         {
-          "strike": 910.0,
-          "pct_from_price": 20.3,
-          "chance_above_pct": 8.1,
-          "chance_below_pct": 91.9
+          "strike": 670.0,
+          "volume": 0,
+          "open_interest": 462
         },
-        {
-          "strike": 980.0,
-          "pct_from_price": 29.5,
-          "chance_above_pct": 2.7,
-          "chance_below_pct": 97.3
-        }
-      ],
-      "busiest_call_by_volume": {
-        "strike": 900.0,
-        "volume": 9058,
-        "open_interest": 13379
-      },
-      "busiest_put_by_volume": {
-        "strike": 420.0,
-        "volume": 27506,
-        "open_interest": 6714
-      },
-      "biggest_call_open_interest": {
-        "strike": 1000.0,
-        "volume": 7881,
-        "open_interest": 15661
-      },
-      "biggest_put_open_interest": {
-        "strike": 600.0,
-        "volume": 1843,
-        "open_interest": 11945
-      }
-    },
-    {
-      "horizon": "1 month",
-      "target_days": 30,
-      "expiry": "2027-01-08",
-      "days_to_expiry": 28,
-      "call_volume": 3127,
-      "put_volume": 1746,
-      "put_call_volume": 0.56,
-      "call_open_interest": 11078,
-      "put_open_interest": 8219,
-      "put_call_open_interest": 0.74,
-      "atm_strike": 755.0,
-      "atm_iv_pct": 79.6,
-      "implied_move_straddle": 132.93,
-      "implied_move_straddle_pct": 17.6,
-      "one_sd_move": 166.93,
-      "one_sd_move_pct": 22.1,
-      "top_call_open_interest": [
         {
           "strike": 1000.0,
-          "volume": 86,
-          "open_interest": 649
-        },
-        {
-          "strike": 1200.0,
-          "volume": 116,
-          "open_interest": 414
-        },
-        {
-          "strike": 800.0,
-          "volume": 162,
-          "open_interest": 309
+          "volume": 115,
+          "open_interest": 396
         }
       ],
       "top_put_open_interest": [
         {
           "strike": 500.0,
-          "volume": 37,
-          "open_interest": 779
+          "volume": 13,
+          "open_interest": 366
         },
         {
-          "strike": 490.0,
-          "volume": 1,
-          "open_interest": 709
+          "strike": 670.0,
+          "volume": 28,
+          "open_interest": 314
         },
         {
-          "strike": 535.0,
-          "volume": 25,
-          "open_interest": 515
+          "strike": 665.0,
+          "volume": 29,
+          "open_interest": 273
         }
       ],
       "top_call_volume": [
         {
-          "strike": 850.0,
-          "volume": 274,
-          "open_interest": 117
+          "strike": 770.0,
+          "volume": 294,
+          "open_interest": 119
         },
         {
-          "strike": 785.0,
-          "volume": 264,
-          "open_interest": 72
+          "strike": 800.0,
+          "volume": 190,
+          "open_interest": 311
         },
         {
-          "strike": 1090.0,
-          "volume": 210,
-          "open_interest": 76
+          "strike": 780.0,
+          "volume": 119,
+          "open_interest": 201
         }
       ],
       "top_put_volume": [
         {
-          "strike": 750.0,
-          "volume": 144,
-          "open_interest": 116
+          "strike": 760.0,
+          "volume": 176,
+          "open_interest": 95
         },
         {
           "strike": 600.0,
-          "volume": 141,
-          "open_interest": 282
+          "volume": 81,
+          "open_interest": 99
         },
         {
-          "strike": 390.0,
-          "volume": 99,
-          "open_interest": 10
+          "strike": 765.0,
+          "volume": 70,
+          "open_interest": 24
         }
       ],
-      "max_pain": 695.0,
+      "max_pain": 697.5,
       "skew": {
         "basis": "25-delta",
-        "put_strike": 665.0,
-        "put_iv_pct": 82.3,
-        "call_strike": 895.0,
-        "call_iv_pct": 76.6,
-        "put_minus_call_pts": 5.7
+        "put_strike": 705.0,
+        "put_iv_pct": 104.5,
+        "call_strike": 840.0,
+        "call_iv_pct": 98.9,
+        "put_minus_call_pts": 5.6
       },
       "odds": [
         {
-          "strike": 530.0,
-          "pct_from_price": -30.0,
-          "chance_above_pct": 90.3,
-          "chance_below_pct": 9.7
+          "strike": 535.0,
+          "pct_from_price": -30.1,
+          "chance_above_pct": 98.2,
+          "chance_below_pct": 1.8
         },
         {
-          "strike": 605.0,
-          "pct_from_price": -20.1,
-          "chance_above_pct": 79.9,
-          "chance_below_pct": 20.1
+          "strike": 612.5,
+          "pct_from_price": -20.0,
+          "chance_above_pct": 92.6,
+          "chance_below_pct": 7.4
         },
         {
-          "strike": 680.0,
-          "pct_from_price": -10.1,
-          "chance_above_pct": 64.1,
-          "chance_below_pct": 35.9
+          "strike": 690.0,
+          "pct_from_price": -9.8,
+          "chance_above_pct": 75.8,
+          "chance_below_pct": 24.2
         },
         {
-          "strike": 830.0,
-          "pct_from_price": 9.7,
-          "chance_above_pct": 29.7,
-          "chance_below_pct": 70.3
+          "strike": 840.0,
+          "pct_from_price": 9.8,
+          "chance_above_pct": 21.3,
+          "chance_below_pct": 78.7
         },
         {
-          "strike": 910.0,
-          "pct_from_price": 20.3,
-          "chance_above_pct": 16.2,
-          "chance_below_pct": 83.8
+          "strike": 920.0,
+          "pct_from_price": 20.2,
+          "chance_above_pct": 5.9,
+          "chance_below_pct": 94.1
         },
         {
-          "strike": 980.0,
-          "pct_from_price": 29.5,
-          "chance_above_pct": 9.1,
-          "chance_below_pct": 90.9
+          "strike": 995.0,
+          "pct_from_price": 30.0,
+          "chance_above_pct": 1.7,
+          "chance_below_pct": 98.3
         }
       ],
       "busiest_call_by_volume": {
-        "strike": 850.0,
-        "volume": 274,
-        "open_interest": 117
+        "strike": 770.0,
+        "volume": 294,
+        "open_interest": 119
       },
       "busiest_put_by_volume": {
-        "strike": 750.0,
-        "volume": 144,
-        "open_interest": 116
+        "strike": 760.0,
+        "volume": 176,
+        "open_interest": 95
       },
       "biggest_call_open_interest": {
-        "strike": 1000.0,
-        "volume": 86,
-        "open_interest": 649
+        "strike": 830.0,
+        "volume": 46,
+        "open_interest": 643
       },
       "biggest_put_open_interest": {
         "strike": 500.0,
-        "volume": 37,
-        "open_interest": 779
+        "volume": 13,
+        "open_interest": 366
+      }
+    },
+    {
+      "horizon": "1 month",
+      "target_days": 30,
+      "expiry": "2027-01-15",
+      "days_to_expiry": 31,
+      "call_volume": 8093,
+      "put_volume": 5475,
+      "put_call_volume": 0.68,
+      "call_open_interest": 420628,
+      "put_open_interest": 333074,
+      "put_call_open_interest": 0.79,
+      "atm_strike": 770.0,
+      "atm_iv_pct": 77.6,
+      "implied_move_straddle": 138.82,
+      "implied_move_straddle_pct": 18.1,
+      "one_sd_move": 173.16,
+      "one_sd_move_pct": 22.6,
+      "top_call_open_interest": [
+        {
+          "strike": 900.0,
+          "volume": 387,
+          "open_interest": 23572
+        },
+        {
+          "strike": 1000.0,
+          "volume": 706,
+          "open_interest": 17075
+        },
+        {
+          "strike": 1200.0,
+          "volume": 56,
+          "open_interest": 15341
+        }
+      ],
+      "top_put_open_interest": [
+        {
+          "strike": 580.0,
+          "volume": 9,
+          "open_interest": 9342
+        },
+        {
+          "strike": 700.0,
+          "volume": 391,
+          "open_interest": 7980
+        },
+        {
+          "strike": 80.0,
+          "volume": 0,
+          "open_interest": 7905
+        }
+      ],
+      "top_call_volume": [
+        {
+          "strike": 1000.0,
+          "volume": 706,
+          "open_interest": 17075
+        },
+        {
+          "strike": 850.0,
+          "volume": 690,
+          "open_interest": 7506
+        },
+        {
+          "strike": 800.0,
+          "volume": 605,
+          "open_interest": 9962
+        }
+      ],
+      "top_put_volume": [
+        {
+          "strike": 780.0,
+          "volume": 2465,
+          "open_interest": 2394
+        },
+        {
+          "strike": 700.0,
+          "volume": 391,
+          "open_interest": 7980
+        },
+        {
+          "strike": 570.0,
+          "volume": 334,
+          "open_interest": 7576
+        }
+      ],
+      "max_pain": 670.0,
+      "skew": {
+        "basis": "25-delta",
+        "put_strike": 670.0,
+        "put_iv_pct": 81.2,
+        "call_strike": 910.0,
+        "call_iv_pct": 74.3,
+        "put_minus_call_pts": 6.9
+      },
+      "odds": [
+        {
+          "strike": 540.0,
+          "pct_from_price": -29.4,
+          "chance_above_pct": 88.8,
+          "chance_below_pct": 11.2
+        },
+        {
+          "strike": 610.0,
+          "pct_from_price": -20.3,
+          "chance_above_pct": 78.8,
+          "chance_below_pct": 21.2
+        },
+        {
+          "strike": 690.0,
+          "pct_from_price": -9.8,
+          "chance_above_pct": 62.8,
+          "chance_below_pct": 37.2
+        },
+        {
+          "strike": 840.0,
+          "pct_from_price": 9.8,
+          "chance_above_pct": 29.8,
+          "chance_below_pct": 70.2
+        },
+        {
+          "strike": 920.0,
+          "pct_from_price": 20.2,
+          "chance_above_pct": 16.9,
+          "chance_below_pct": 83.1
+        },
+        {
+          "strike": 990.0,
+          "pct_from_price": 29.4,
+          "chance_above_pct": 9.5,
+          "chance_below_pct": 90.5
+        }
+      ],
+      "busiest_call_by_volume": {
+        "strike": 1000.0,
+        "volume": 706,
+        "open_interest": 17075
+      },
+      "busiest_put_by_volume": {
+        "strike": 780.0,
+        "volume": 2465,
+        "open_interest": 2394
+      },
+      "biggest_call_open_interest": {
+        "strike": 900.0,
+        "volume": 387,
+        "open_interest": 23572
+      },
+      "biggest_put_open_interest": {
+        "strike": 580.0,
+        "volume": 9,
+        "open_interest": 9342
       }
     },
     {
       "horizon": "6 months",
       "target_days": 182,
       "expiry": "2027-06-17",
-      "days_to_expiry": 188,
-      "call_volume": 3675,
-      "put_volume": 6383,
-      "put_call_volume": 1.74,
-      "call_open_interest": 167625,
-      "put_open_interest": 157469,
-      "put_call_open_interest": 0.94,
-      "atm_strike": 760.0,
-      "atm_iv_pct": 65.2,
-      "implied_move_straddle": 279.18,
-      "implied_move_straddle_pct": 36.9,
-      "one_sd_move": 353.86,
-      "one_sd_move_pct": 46.8,
+      "days_to_expiry": 184,
+      "call_volume": 851,
+      "put_volume": 1925,
+      "put_call_volume": 2.26,
+      "call_open_interest": 168145,
+      "put_open_interest": 161100,
+      "put_call_open_interest": 0.96,
+      "atm_strike": 770.0,
+      "atm_iv_pct": 65.1,
+      "implied_move_straddle": 279.27,
+      "implied_move_straddle_pct": 36.5,
+      "one_sd_move": 353.69,
+      "one_sd_move_pct": 46.2,
       "top_call_open_interest": [
         {
           "strike": 1000.0,
-          "volume": 102,
-          "open_interest": 5549
+          "volume": 29,
+          "open_interest": 5502
         },
         {
           "strike": 2500.0,
-          "volume": 11,
-          "open_interest": 5376
+          "volume": 1,
+          "open_interest": 5368
         },
         {
           "strike": 900.0,
-          "volume": 69,
-          "open_interest": 5036
+          "volume": 1,
+          "open_interest": 5071
         }
       ],
       "top_put_open_interest": [
         {
           "strike": 600.0,
-          "volume": 219,
-          "open_interest": 9392
+          "volume": 20,
+          "open_interest": 9386
         },
         {
           "strike": 500.0,
-          "volume": 799,
-          "open_interest": 6634
+          "volume": 128,
+          "open_interest": 7636
         },
         {
           "strike": 70.0,
           "volume": 0,
-          "open_interest": 5703
+          "open_interest": 5702
         }
       ],
       "top_call_volume": [
         {
-          "strike": 1240.0,
-          "volume": 551,
-          "open_interest": 478
-        },
-        {
-          "strike": 1600.0,
-          "volume": 310,
-          "open_interest": 2553
-        },
-        {
           "strike": 1280.0,
-          "volume": 295,
-          "open_interest": 755
+          "volume": 237,
+          "open_interest": 801
+        },
+        {
+          "strike": 620.0,
+          "volume": 220,
+          "open_interest": 757
+        },
+        {
+          "strike": 640.0,
+          "volume": 32,
+          "open_interest": 479
         }
       ],
       "top_put_volume": [
         {
-          "strike": 500.0,
-          "volume": 799,
-          "open_interest": 6634
+          "strike": 570.0,
+          "volume": 386,
+          "open_interest": 611
         },
         {
-          "strike": 560.0,
-          "volume": 648,
-          "open_interest": 807
+          "strike": 470.0,
+          "volume": 315,
+          "open_interest": 1818
         },
         {
-          "strike": 520.0,
-          "volume": 641,
-          "open_interest": 2369
+          "strike": 700.0,
+          "volume": 269,
+          "open_interest": 3555
         }
       ],
-      "max_pain": 710.0,
+      "max_pain": 720.0,
       "skew": {
         "basis": "25-delta",
         "put_strike": 630.0,
-        "put_iv_pct": 66.6,
+        "put_iv_pct": 67.1,
         "call_strike": 1170.0,
-        "call_iv_pct": 62.9,
-        "put_minus_call_pts": 3.7
+        "call_iv_pct": 61.7,
+        "put_minus_call_pts": 5.4
       },
       "odds": [
         {
-          "strike": 530.0,
-          "pct_from_price": -30.0,
-          "chance_above_pct": 68.5,
-          "chance_below_pct": 31.5
+          "strike": 540.0,
+          "pct_from_price": -29.4,
+          "chance_above_pct": 67.8,
+          "chance_below_pct": 32.2
         },
         {
           "strike": 610.0,
-          "pct_from_price": -19.4,
-          "chance_above_pct": 58.2,
-          "chance_below_pct": 41.8
+          "pct_from_price": -20.3,
+          "chance_above_pct": 59.0,
+          "chance_below_pct": 41.0
         },
         {
-          "strike": 680.0,
-          "pct_from_price": -10.1,
-          "chance_above_pct": 49.7,
-          "chance_below_pct": 50.3
+          "strike": 690.0,
+          "pct_from_price": -9.8,
+          "chance_above_pct": 49.5,
+          "chance_below_pct": 50.5
         },
         {
-          "strike": 830.0,
-          "pct_from_price": 9.7,
+          "strike": 840.0,
+          "pct_from_price": 9.8,
           "chance_above_pct": 33.3,
           "chance_below_pct": 66.7
         },
         {
-          "strike": 910.0,
-          "pct_from_price": 20.3,
-          "chance_above_pct": 26.4,
-          "chance_below_pct": 73.6
+          "strike": 920.0,
+          "pct_from_price": 20.2,
+          "chance_above_pct": 26.3,
+          "chance_below_pct": 73.7
         },
         {
-          "strike": 980.0,
-          "pct_from_price": 29.5,
-          "chance_above_pct": 21.4,
-          "chance_below_pct": 78.6
+          "strike": 990.0,
+          "pct_from_price": 29.4,
+          "chance_above_pct": 21.2,
+          "chance_below_pct": 78.8
         }
       ],
       "busiest_call_by_volume": {
-        "strike": 1240.0,
-        "volume": 551,
-        "open_interest": 478
+        "strike": 1280.0,
+        "volume": 237,
+        "open_interest": 801
       },
       "busiest_put_by_volume": {
-        "strike": 500.0,
-        "volume": 799,
-        "open_interest": 6634
+        "strike": 570.0,
+        "volume": 386,
+        "open_interest": 611
       },
       "biggest_call_open_interest": {
         "strike": 1000.0,
-        "volume": 102,
-        "open_interest": 5549
+        "volume": 29,
+        "open_interest": 5502
       },
       "biggest_put_open_interest": {
         "strike": 600.0,
-        "volume": 219,
-        "open_interest": 9392
+        "volume": 20,
+        "open_interest": 9386
       }
     },
     {
       "horizon": "1 year",
       "target_days": 365,
       "expiry": "2027-12-17",
-      "days_to_expiry": 371,
-      "call_volume": 1147,
-      "put_volume": 1084,
-      "put_call_volume": 0.95,
-      "call_open_interest": 98756,
-      "put_open_interest": 71439,
+      "days_to_expiry": 367,
+      "call_volume": 101,
+      "put_volume": 167,
+      "put_call_volume": 1.65,
+      "call_open_interest": 99218,
+      "put_open_interest": 71872,
       "put_call_open_interest": 0.72,
-      "atm_strike": 760.0,
-      "atm_iv_pct": 62.4,
-      "implied_move_straddle": 370.52,
-      "implied_move_straddle_pct": 49.0,
-      "one_sd_move": 475.96,
-      "one_sd_move_pct": 62.9,
+      "atm_strike": 770.0,
+      "atm_iv_pct": 62.3,
+      "implied_move_straddle": 372.27,
+      "implied_move_straddle_pct": 48.6,
+      "one_sd_move": 477.99,
+      "one_sd_move_pct": 62.5,
       "top_call_open_interest": [
         {
           "strike": 5.0,
           "volume": 0,
-          "open_interest": 6237
+          "open_interest": 6241
         },
         {
           "strike": 2500.0,
-          "volume": 6,
-          "open_interest": 2779
+          "volume": 14,
+          "open_interest": 2771
         },
         {
           "strike": 25.0,
@@ -668,290 +668,298 @@
       "top_put_open_interest": [
         {
           "strike": 40.0,
-          "volume": 2,
-          "open_interest": 6064
+          "volume": 0,
+          "open_interest": 6063
+        },
+        {
+          "strike": 400.0,
+          "volume": 12,
+          "open_interest": 2410
         },
         {
           "strike": 70.0,
           "volume": 0,
           "open_interest": 2367
-        },
-        {
-          "strike": 400.0,
-          "volume": 112,
-          "open_interest": 2182
         }
       ],
       "top_call_volume": [
         {
-          "strike": 1000.0,
-          "volume": 184,
-          "open_interest": 1143
+          "strike": 1040.0,
+          "volume": 16,
+          "open_interest": 467
         },
         {
-          "strike": 1900.0,
-          "volume": 150,
-          "open_interest": 587
+          "strike": 2500.0,
+          "volume": 14,
+          "open_interest": 2771
         },
         {
-          "strike": 1910.0,
-          "volume": 150,
-          "open_interest": 294
+          "strike": 1990.0,
+          "volume": 6,
+          "open_interest": 151
         }
       ],
       "top_put_volume": [
         {
           "strike": 700.0,
-          "volume": 265,
-          "open_interest": 1082
+          "volume": 62,
+          "open_interest": 1211
         },
         {
-          "strike": 600.0,
-          "volume": 260,
-          "open_interest": 1479
+          "strike": 890.0,
+          "volume": 21,
+          "open_interest": 350
         },
         {
           "strike": 400.0,
-          "volume": 112,
-          "open_interest": 2182
+          "volume": 12,
+          "open_interest": 2410
         }
       ],
-      "max_pain": 580.0,
+      "max_pain": 590.0,
       "skew": {
         "basis": "25-delta",
         "put_strike": 630.0,
-        "put_iv_pct": 63.1,
-        "call_strike": 1440.0,
-        "call_iv_pct": 59.7,
-        "put_minus_call_pts": 3.4
+        "put_iv_pct": 63.7,
+        "call_strike": 1460.0,
+        "call_iv_pct": 59.8,
+        "put_minus_call_pts": 3.9
       },
       "odds": [
         {
-          "strike": 530.0,
-          "pct_from_price": -30.0,
-          "chance_above_pct": 58.9,
-          "chance_below_pct": 41.1
+          "strike": 540.0,
+          "pct_from_price": -29.4,
+          "chance_above_pct": 58.3,
+          "chance_below_pct": 41.7
         },
         {
           "strike": 610.0,
-          "pct_from_price": -19.4,
-          "chance_above_pct": 50.7,
-          "chance_below_pct": 49.3
+          "pct_from_price": -20.3,
+          "chance_above_pct": 51.3,
+          "chance_below_pct": 48.7
         },
         {
-          "strike": 680.0,
-          "pct_from_price": -10.1,
-          "chance_above_pct": 44.3,
-          "chance_below_pct": 55.7
+          "strike": 690.0,
+          "pct_from_price": -9.8,
+          "chance_above_pct": 44.0,
+          "chance_below_pct": 56.0
         },
         {
-          "strike": 830.0,
-          "pct_from_price": 9.7,
+          "strike": 840.0,
+          "pct_from_price": 9.8,
           "chance_above_pct": 32.3,
           "chance_below_pct": 67.7
         },
         {
-          "strike": 910.0,
-          "pct_from_price": 20.3,
+          "strike": 920.0,
+          "pct_from_price": 20.2,
           "chance_above_pct": 27.2,
           "chance_below_pct": 72.8
         },
         {
-          "strike": 980.0,
-          "pct_from_price": 29.5,
-          "chance_above_pct": 23.3,
-          "chance_below_pct": 76.7
+          "strike": 990.0,
+          "pct_from_price": 29.4,
+          "chance_above_pct": 23.4,
+          "chance_below_pct": 76.6
         }
       ],
       "busiest_call_by_volume": {
-        "strike": 1000.0,
-        "volume": 184,
-        "open_interest": 1143
+        "strike": 1040.0,
+        "volume": 16,
+        "open_interest": 467
       },
       "busiest_put_by_volume": {
         "strike": 700.0,
-        "volume": 265,
-        "open_interest": 1082
+        "volume": 62,
+        "open_interest": 1211
       },
       "biggest_call_open_interest": {
         "strike": 5.0,
         "volume": 0,
-        "open_interest": 6237
+        "open_interest": 6241
       },
       "biggest_put_open_interest": {
         "strike": 40.0,
-        "volume": 2,
-        "open_interest": 6064
+        "volume": 0,
+        "open_interest": 6063
       }
     }
   ],
   "term_structure": [
     {
-      "expiry": "2026-12-14",
-      "days_to_expiry": 3,
-      "atm_iv_pct": 58.6,
-      "implied_move_straddle_pct": 4.2,
-      "put_call_volume": 0.66,
-      "put_call_open_interest": 0.72
-    },
-    {
       "expiry": "2026-12-16",
-      "days_to_expiry": 5,
-      "atm_iv_pct": 77.1,
-      "implied_move_straddle_pct": 7.2,
-      "put_call_volume": 0.57,
+      "days_to_expiry": 1,
+      "atm_iv_pct": 92.9,
+      "implied_move_straddle_pct": 4.3,
+      "put_call_volume": 0.63,
       "put_call_open_interest": 0.67
     },
     {
       "expiry": "2026-12-18",
-      "days_to_expiry": 7,
-      "atm_iv_pct": 103.7,
-      "implied_move_straddle_pct": 11.5,
-      "put_call_volume": 1.07,
-      "put_call_open_interest": 0.96
+      "days_to_expiry": 3,
+      "atm_iv_pct": 126.5,
+      "implied_move_straddle_pct": 9.5,
+      "put_call_volume": 0.58,
+      "put_call_open_interest": 0.99
     },
     {
       "expiry": "2026-12-21",
-      "days_to_expiry": 10,
-      "atm_iv_pct": 94.8,
-      "implied_move_straddle_pct": 12.5,
-      "put_call_volume": 0.66,
-      "put_call_open_interest": 0.77
+      "days_to_expiry": 6,
+      "atm_iv_pct": 101.9,
+      "implied_move_straddle_pct": 10.6,
+      "put_call_volume": 0.56,
+      "put_call_open_interest": 0.64
     },
     {
       "expiry": "2026-12-23",
-      "days_to_expiry": 12,
-      "atm_iv_pct": 93.9,
-      "implied_move_straddle_pct": 13.6,
-      "put_call_volume": 1.7,
-      "put_call_open_interest": 2.33
+      "days_to_expiry": 8,
+      "atm_iv_pct": 99.5,
+      "implied_move_straddle_pct": 11.9,
+      "put_call_volume": 1.14,
+      "put_call_open_interest": 2.16
     },
     {
       "expiry": "2026-12-24",
-      "days_to_expiry": 13,
-      "atm_iv_pct": 92.4,
-      "implied_move_straddle_pct": 13.8,
+      "days_to_expiry": 9,
+      "atm_iv_pct": 97.4,
+      "implied_move_straddle_pct": 12.3,
       "put_call_volume": 1.29,
-      "put_call_open_interest": 0.97
+      "put_call_open_interest": 1.09
+    },
+    {
+      "expiry": "2026-12-28",
+      "days_to_expiry": 13,
+      "atm_iv_pct": 84.7,
+      "implied_move_straddle_pct": 12.8,
+      "put_call_volume": 1.66,
+      "put_call_open_interest": 1.76
+    },
+    {
+      "expiry": "2026-12-30",
+      "days_to_expiry": 15,
+      "atm_iv_pct": 84.0,
+      "implied_move_straddle_pct": 13.7,
+      "put_call_volume": 4.61,
+      "put_call_open_interest": null
     },
     {
       "expiry": "2026-12-31",
-      "days_to_expiry": 20,
-      "atm_iv_pct": 82.3,
-      "implied_move_straddle_pct": 15.4,
-      "put_call_volume": 0.98,
-      "put_call_open_interest": 0.88
+      "days_to_expiry": 16,
+      "atm_iv_pct": 84.2,
+      "implied_move_straddle_pct": 14.2,
+      "put_call_volume": 1.24,
+      "put_call_open_interest": 0.92
     },
     {
       "expiry": "2027-01-08",
-      "days_to_expiry": 28,
-      "atm_iv_pct": 79.6,
-      "implied_move_straddle_pct": 17.6,
-      "put_call_volume": 0.56,
-      "put_call_open_interest": 0.74
+      "days_to_expiry": 24,
+      "atm_iv_pct": 79.5,
+      "implied_move_straddle_pct": 16.3,
+      "put_call_volume": 0.34,
+      "put_call_open_interest": 0.73
     },
     {
       "expiry": "2027-01-15",
-      "days_to_expiry": 35,
-      "atm_iv_pct": 77.3,
-      "implied_move_straddle_pct": 19.1,
-      "put_call_volume": 0.44,
-      "put_call_open_interest": 0.8
+      "days_to_expiry": 31,
+      "atm_iv_pct": 77.6,
+      "implied_move_straddle_pct": 18.1,
+      "put_call_volume": 0.68,
+      "put_call_open_interest": 0.79
     },
     {
       "expiry": "2027-01-22",
-      "days_to_expiry": 42,
-      "atm_iv_pct": 75.6,
-      "implied_move_straddle_pct": 20.4,
-      "put_call_volume": 1.41,
-      "put_call_open_interest": 0.87
+      "days_to_expiry": 38,
+      "atm_iv_pct": 75.3,
+      "implied_move_straddle_pct": 19.4,
+      "put_call_volume": 0.75,
+      "put_call_open_interest": 0.96
     },
     {
       "expiry": "2027-01-29",
-      "days_to_expiry": 49,
-      "atm_iv_pct": 74.4,
-      "implied_move_straddle_pct": 21.7,
-      "put_call_volume": 1.04,
-      "put_call_open_interest": 1.49
+      "days_to_expiry": 45,
+      "atm_iv_pct": 74.6,
+      "implied_move_straddle_pct": 20.9,
+      "put_call_volume": 0.82,
+      "put_call_open_interest": 0.92
     },
     {
       "expiry": "2027-02-19",
-      "days_to_expiry": 70,
+      "days_to_expiry": 66,
       "atm_iv_pct": 70.5,
-      "implied_move_straddle_pct": 24.6,
-      "put_call_volume": 0.64,
-      "put_call_open_interest": 0.4
+      "implied_move_straddle_pct": 23.9,
+      "put_call_volume": 0.55,
+      "put_call_open_interest": 0.41
     },
     {
       "expiry": "2027-03-19",
-      "days_to_expiry": 98,
-      "atm_iv_pct": 69.7,
-      "implied_move_straddle_pct": 28.7,
-      "put_call_volume": 1.0,
-      "put_call_open_interest": 0.83
+      "days_to_expiry": 94,
+      "atm_iv_pct": 69.5,
+      "implied_move_straddle_pct": 28.1,
+      "put_call_volume": 0.38,
+      "put_call_open_interest": 0.82
     },
     {
       "expiry": "2027-04-16",
-      "days_to_expiry": 126,
-      "atm_iv_pct": 68.1,
-      "implied_move_straddle_pct": 31.7,
-      "put_call_volume": 0.36,
-      "put_call_open_interest": 1.31
+      "days_to_expiry": 122,
+      "atm_iv_pct": 68.0,
+      "implied_move_straddle_pct": 31.0,
+      "put_call_volume": 1.05,
+      "put_call_open_interest": 1.29
     },
     {
       "expiry": "2027-05-21",
-      "days_to_expiry": 161,
-      "atm_iv_pct": 66.4,
-      "implied_move_straddle_pct": 34.8,
-      "put_call_volume": 0.87,
-      "put_call_open_interest": 1.05
+      "days_to_expiry": 157,
+      "atm_iv_pct": 66.3,
+      "implied_move_straddle_pct": 34.4,
+      "put_call_volume": 0.02,
+      "put_call_open_interest": 1.03
     },
     {
       "expiry": "2027-06-17",
-      "days_to_expiry": 188,
-      "atm_iv_pct": 65.2,
-      "implied_move_straddle_pct": 36.9,
-      "put_call_volume": 1.74,
-      "put_call_open_interest": 0.94
+      "days_to_expiry": 184,
+      "atm_iv_pct": 65.1,
+      "implied_move_straddle_pct": 36.5,
+      "put_call_volume": 2.26,
+      "put_call_open_interest": 0.96
     },
     {
       "expiry": "2027-07-16",
-      "days_to_expiry": 217,
-      "atm_iv_pct": 64.3,
-      "implied_move_straddle_pct": 39.0,
-      "put_call_volume": 0.69,
-      "put_call_open_interest": 1.38
+      "days_to_expiry": 213,
+      "atm_iv_pct": 64.6,
+      "implied_move_straddle_pct": 38.8,
+      "put_call_volume": 0.73,
+      "put_call_open_interest": 1.37
     },
     {
       "expiry": "2027-08-20",
-      "days_to_expiry": 252,
-      "atm_iv_pct": 63.7,
-      "implied_move_straddle_pct": 41.5,
-      "put_call_volume": 7.41,
+      "days_to_expiry": 248,
+      "atm_iv_pct": 63.6,
+      "implied_move_straddle_pct": 41.2,
+      "put_call_volume": 0.15,
       "put_call_open_interest": 1.57
     },
     {
       "expiry": "2027-09-17",
-      "days_to_expiry": 280,
+      "days_to_expiry": 276,
       "atm_iv_pct": 63.1,
-      "implied_move_straddle_pct": 43.3,
-      "put_call_volume": 0.33,
+      "implied_move_straddle_pct": 43.0,
+      "put_call_volume": 1.55,
       "put_call_open_interest": 0.83
     },
     {
       "expiry": "2027-11-19",
-      "days_to_expiry": 343,
-      "atm_iv_pct": 62.7,
-      "implied_move_straddle_pct": 47.4,
-      "put_call_volume": 1.32,
-      "put_call_open_interest": 1.52
+      "days_to_expiry": 339,
+      "atm_iv_pct": 62.5,
+      "implied_move_straddle_pct": 47.0,
+      "put_call_volume": 0.03,
+      "put_call_open_interest": 1.6
     },
     {
       "expiry": "2027-12-17",
-      "days_to_expiry": 371,
-      "atm_iv_pct": 62.4,
-      "implied_move_straddle_pct": 49.0,
-      "put_call_volume": 0.95,
+      "days_to_expiry": 367,
+      "atm_iv_pct": 62.3,
+      "implied_move_straddle_pct": 48.6,
+      "put_call_volume": 1.65,
       "put_call_open_interest": 0.72
     }
   ],
