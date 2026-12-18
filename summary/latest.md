@@ -1,88 +1,89 @@
-# MU options summary for 2026-12-16
+# MU options summary for 2026-12-17
 
-- Source: Cboe delayed quotes, as of 2026-12-16T15:59:59 (built 2026-12-17T02:40:11Z)
-- MU close: 801.79 (7.87% on the day; prior close 743.26)
-- IV30: 73.146 (change 0.0)
-- All expiries: put/call 0.74 by volume, 0.85 by open interest (760,022 calls / 560,478 puts traded)
+- Source: Cboe delayed quotes, as of 2026-12-17T15:59:59 (built 2026-12-18T01:39:00Z)
+- MU close: 859.81 (7.24% on the day; prior close 801.79)
+- IV30: 67.177 (change 0.0)
+- All expiries: put/call 0.62 by volume, 0.86 by open interest (507,271 calls / 313,500 puts traded)
 
-## 1 day: 2026-12-18 expiry (2 days)
-- Put/call: 0.73 by volume (108,105 calls / 79,114 puts), 0.98 by open interest
-- ATM strike 800.0, ATM IV 135.1%
-- Implied move (straddle): ±$64.05 (±8.0%); 1-sd from IV: ±$80.2 (±10.0%)
-- Busiest call: $800 (13,127 vol, 13,554 OI); busiest put: $800 (7,128 vol, 9,928 OI)
-- Biggest open interest: call $1000 (4,870 vol, 14,643 OI); put $420 (187 vol, 25,767 OI)
-- Open interest clusters: calls $1000 (4,870 vol, 14,643 OI), $900 (10,018 vol, 14,555 OI), $800 (13,127 vol, 13,554 OI); puts $420 (187 vol, 25,767 OI), $400 (554 vol, 11,834 OI), $600 (1,800 vol, 11,341 OI)
-- Max pain: 712.5
-- Skew (25-delta): put $750 IV 138.2% vs call $860 IV 132.3% = +5.9 pts
-- Market-implied odds at expiry: below $562.5 (-29.8%): 0.6%; below $642.5 (-19.9%): 2.3%; below $722.5 (-9.9%): 17.0%; above $880 (+9.8%): 15.8%; above $960 (+19.7%): 3.3%; above $1040 (+29.7%): 1.2%
+## 1 day: 2026-12-18 expiry (1 days)
+- Put/call: 0.58 by volume (283,742 calls / 165,796 puts), 0.99 by open interest
+- ATM strike 860.0, ATM IV 163.9%
+- Implied move (straddle): ±$59.82 (±7.0%); 1-sd from IV: ±$73.74 (±8.6%)
+- Busiest call: $900 (27,599 vol, 14,725 OI); busiest put: $800 (12,427 vol, 11,180 OI)
+- Biggest open interest: call $1000 (21,921 vol, 15,495 OI); put $420 (118 vol, 25,788 OI)
+- Open interest clusters: calls $1000 (21,921 vol, 15,495 OI), $900 (27,599 vol, 14,725 OI), $800 (8,427 vol, 13,536 OI); puts $420 (118 vol, 25,788 OI), $400 (122 vol, 11,840 OI), $170 (0 vol, 11,347 OI)
+- Max pain: 720.0
+- Skew (25-delta): put $815 IV 162.0% vs call $920 IV 167.2% = -5.2 pts
+- Market-implied odds at expiry: below $602.5 (-29.9%): 1.1%; below $687.5 (-20.0%): 1.9%; below $775 (-9.9%): 12.2%; above $945 (+9.9%): 13.3%; above $1030 (+19.8%): 2.4%; above $1120 (+30.3%): 0.5%
 
-## 1 week: 2026-12-23 expiry (7 days)
-- Put/call: 1.08 by volume (3,840 calls / 4,164 puts), 2.07 by open interest
-- ATM strike 800.0, ATM IV 91.8%
-- Implied move (straddle): ±$81.43 (±10.2%); 1-sd from IV: ±$101.9 (±12.7%)
-- Busiest call: $800 (744 vol, 553 OI); busiest put: $780 (640 vol, 204 OI)
-- Biggest open interest: call $800 (744 vol, 553 OI); put $670 (6 vol, 1,123 OI)
-- Open interest clusters: calls $800 (744 vol, 553 OI), $765 (54 vol, 411 OI), $730 (5 vol, 326 OI); puts $670 (6 vol, 1,123 OI), $675 (35 vol, 992 OI), $727.5 (6 vol, 611 OI)
-- Max pain: 765.0
-- Skew (25-delta): put $740 IV 95.4% vs call $880 IV 93.5% = +1.9 pts
-- Market-implied odds at expiry: below $562.5 (-29.8%): 3.4%; below $642.5 (-19.9%): 6.7%; below $722.5 (-9.9%): 23.5%; above $880 (+9.8%): 21.7%; above $960 (+19.7%): 7.2%; above $1040 (+29.7%): 1.9%
+## 1 week: 2026-12-24 expiry (7 days)
+- Put/call: 0.67 by volume (29,918 calls / 20,109 puts), 1.14 by open interest
+- ATM strike 860.0, ATM IV 84.6%
+- Implied move (straddle): ±$80.07 (±9.3%); 1-sd from IV: ±$100.73 (±11.7%)
+- Busiest call: $900 (3,914 vol, 1,258 OI); busiest put: $800 (3,339 vol, 530 OI)
+- Biggest open interest: call $750 (161 vol, 2,035 OI); put $550 (868 vol, 2,172 OI)
+- Open interest clusters: calls $750 (161 vol, 2,035 OI), $1000 (2,419 vol, 1,384 OI), $800 (854 vol, 1,289 OI); puts $550 (868 vol, 2,172 OI), $595 (1 vol, 1,837 OI), $450 (23 vol, 1,720 OI)
+- Max pain: 750.0
+- Skew (25-delta): put $800 IV 85.8% vs call $940 IV 84.1% = +1.7 pts
+- Market-implied odds at expiry: below $602.5 (-29.9%): 2.2%; below $687.5 (-20.0%): 5.5%; below $775 (-9.9%): 21.3%; above $945 (+9.9%): 19.2%; above $1030 (+19.8%): 5.9%; above $1120 (+30.3%): 1.9%
 
-## 1 month: 2027-01-15 expiry (30 days)
-- Put/call: 0.56 by volume (31,193 calls / 17,544 puts), 0.8 by open interest
-- ATM strike 800.0, ATM IV 73.7%
-- Implied move (straddle): ±$135.0 (±16.8%); 1-sd from IV: ±$169.32 (±21.1%)
-- Busiest call: $900 (3,844 vol, 23,491 OI); busiest put: $800 (2,478 vol, 7,817 OI)
-- Biggest open interest: call $900 (3,844 vol, 23,491 OI); put $580 (395 vol, 9,339 OI)
-- Open interest clusters: calls $900 (3,844 vol, 23,491 OI), $1000 (2,598 vol, 16,853 OI), $1200 (317 vol, 15,400 OI); puts $580 (395 vol, 9,339 OI), $700 (1,826 vol, 8,309 OI), $570 (351 vol, 7,950 OI)
+## 1 month: 2027-01-15 expiry (29 days)
+- Put/call: 0.58 by volume (59,566 calls / 34,273 puts), 0.8 by open interest
+- ATM strike 860.0, ATM IV 67.6%
+- Implied move (straddle): ±$130.6 (±15.2%); 1-sd from IV: ±$163.93 (±19.1%)
+- Busiest call: $900 (6,809 vol, 23,524 OI); busiest put: $700 (2,779 vol, 7,852 OI)
+- Biggest open interest: call $900 (6,809 vol, 23,524 OI); put $580 (1,616 vol, 9,626 OI)
+- Open interest clusters: calls $900 (6,809 vol, 23,524 OI), $1000 (4,908 vol, 17,237 OI), $1200 (1,093 vol, 15,402 OI); puts $580 (1,616 vol, 9,626 OI), $570 (900 vol, 8,143 OI), $80 (0 vol, 7,905 OI)
 - Max pain: 690.0
-- Skew (25-delta): put $710 IV 75.8% vs call $940 IV 71.0% = +4.8 pts
-- Market-implied odds at expiry: below $560 (-30.2%): 8.7%; below $640 (-20.2%): 19.1%; below $720 (-10.2%): 34.9%; above $880 (+9.8%): 29.0%; above $960 (+19.7%): 16.4%; above $1040 (+29.7%): 8.4%
+- Skew (25-delta): put $770 IV 70.1% vs call $1000 IV 65.6% = +4.5 pts
+- Market-implied odds at expiry: below $600 (-30.2%): 6.5%; below $690 (-19.7%): 16.8%; below $770 (-10.4%): 32.3%; above $950 (+10.5%): 26.5%; above $1030 (+19.8%): 14.2%; above $1120 (+30.3%): 6.5%
 
-## 6 months: 2027-06-17 expiry (183 days)
-- Put/call: 0.93 by volume (7,486 calls / 6,930 puts), 0.96 by open interest
-- ATM strike 800.0, ATM IV 63.2%
-- Implied move (straddle): ±$282.15 (±35.2%); 1-sd from IV: ±$358.83 (±44.8%)
-- Busiest call: $1400 (684 vol, 1,212 OI); busiest put: $750 (1,402 vol, 3,798 OI)
-- Biggest open interest: call $1000 (320 vol, 5,500 OI); put $600 (122 vol, 9,385 OI)
-- Open interest clusters: calls $1000 (320 vol, 5,500 OI), $2500 (539 vol, 5,371 OI), $900 (85 vol, 5,073 OI); puts $600 (122 vol, 9,385 OI), $500 (558 vol, 7,577 OI), $70 (1 vol, 5,702 OI)
+## 6 months: 2027-06-17 expiry (182 days)
+- Put/call: 0.65 by volume (8,858 calls / 5,772 puts), 0.96 by open interest
+- ATM strike 860.0, ATM IV 60.5%
+- Implied move (straddle): ±$292.27 (±34.0%); 1-sd from IV: ±$367.63 (±42.8%)
+- Busiest call: $1000 (2,509 vol, 5,510 OI); busiest put: $400 (657 vol, 5,574 OI)
+- Biggest open interest: call $1000 (2,509 vol, 5,510 OI); put $600 (270 vol, 9,384 OI)
+- Open interest clusters: calls $1000 (2,509 vol, 5,510 OI), $1200 (579 vol, 5,082 OI), $900 (448 vol, 5,073 OI); puts $600 (270 vol, 9,384 OI), $500 (175 vol, 7,390 OI), $70 (6 vol, 5,701 OI)
 - Max pain: 710.0
-- Skew (25-delta): put $670 IV 64.1% vs call $1210 IV 62.0% = +2.1 pts
-- Market-implied odds at expiry: below $560 (-30.2%): 29.9%; below $640 (-20.2%): 39.5%; below $720 (-10.2%): 49.4%; above $880 (+9.8%): 33.3%; above $960 (+19.7%): 26.5%; above $1040 (+29.7%): 20.9%
+- Skew (25-delta): put $720 IV 63.2% vs call $1280 IV 58.1% = +5.1 pts
+- Market-implied odds at expiry: below $600 (-30.2%): 29.2%; below $690 (-19.7%): 39.4%; below $770 (-10.4%): 48.7%; above $950 (+10.5%): 32.7%; above $1030 (+19.8%): 26.1%; above $1120 (+30.3%): 19.9%
 
-## 1 year: 2027-12-17 expiry (366 days)
-- Put/call: 1.01 by volume (1,280 calls / 1,288 puts), 0.72 by open interest
-- ATM strike 800.0, ATM IV 61.2%
-- Implied move (straddle): ±$381.23 (±47.5%); 1-sd from IV: ±$491.17 (±61.3%)
-- Busiest call: $1180 (121 vol, 299 OI); busiest put: $650 (262 vol, 939 OI)
-- Biggest open interest: call $5 (1 vol, 6,241 OI); put $40 (0 vol, 6,063 OI)
-- Open interest clusters: calls $5 (1 vol, 6,241 OI), $2500 (118 vol, 2,789 OI), $25 (1 vol, 2,171 OI); puts $40 (0 vol, 6,063 OI), $400 (14 vol, 2,409 OI), $70 (0 vol, 2,367 OI)
-- Max pain: 590.0
-- Skew (25-delta): put $660 IV 61.3% vs call $1500 IV 59.1% = +2.2 pts
-- Market-implied odds at expiry: below $560 (-30.2%): 39.9%; below $640 (-20.2%): 47.8%; below $720 (-10.2%): 55.1%; above $880 (+9.8%): 32.3%; above $960 (+19.7%): 27.4%; above $1040 (+29.7%): 23.2%
+## 1 year: 2027-12-17 expiry (365 days)
+- Put/call: 3.06 by volume (1,509 calls / 4,618 puts), 0.72 by open interest
+- ATM strike 860.0, ATM IV 59.2%
+- Implied move (straddle): ±$397.0 (±46.2%); 1-sd from IV: ±$509.22 (±59.2%)
+- Busiest call: $1220 (250 vol, 337 OI); busiest put: $460 (1,257 vol, 95 OI)
+- Biggest open interest: call $5 (1 vol, 6,241 OI); put $40 (1 vol, 6,063 OI)
+- Open interest clusters: calls $5 (1 vol, 6,241 OI), $2500 (54 vol, 2,813 OI), $25 (0 vol, 2,171 OI); puts $40 (1 vol, 6,063 OI), $400 (334 vol, 2,406 OI), $70 (0 vol, 2,367 OI)
+- Max pain: 600.0
+- Skew (25-delta): put $710 IV 61.2% vs call $1580 IV 57.0% = +4.2 pts
+- Market-implied odds at expiry: below $600 (-30.2%): 39.5%; below $690 (-19.7%): 47.5%; below $770 (-10.4%): 54.8%; above $950 (+10.5%): 32.2%; above $1030 (+19.8%): 27.4%; above $1120 (+30.3%): 22.7%
 
 ## IV term structure (every expiry)
 | Expiry | Days | ATM IV | Straddle | P/C vol | P/C OI |
 |---|---|---|---|---|---|
-| 2026-12-18 | 2 | 135.1% | 8.0% | 0.73 | 0.98 |
-| 2026-12-21 | 5 | 95.1% | 8.9% | 0.66 | 0.61 |
-| 2026-12-23 | 7 | 91.8% | 10.2% | 1.08 | 2.07 |
-| 2026-12-24 | 8 | 90.4% | 10.7% | 1.12 | 1.06 |
-| 2026-12-28 | 12 | 76.8% | 11.2% | 0.49 | 1.48 |
-| 2026-12-30 | 14 | 79.2% | 12.4% | 1.89 | 4.85 |
-| 2026-12-31 | 15 | 79.5% | 12.9% | 0.71 | 0.93 |
-| 2027-01-08 | 23 | 74.2% | 14.8% | 0.89 | 0.76 |
-| 2027-01-15 | 30 | 73.7% | 16.8% | 0.56 | 0.8 |
-| 2027-01-22 | 37 | 70.6% | 18.0% | 1.26 | 1.0 |
-| 2027-01-29 | 44 | 70.6% | 19.5% | 0.58 | 0.8 |
-| 2027-02-19 | 65 | 67.5% | 22.6% | 0.1 | 0.42 |
-| 2027-03-19 | 93 | 67.2% | 26.9% | 0.8 | 0.81 |
-| 2027-04-16 | 121 | 65.5% | 29.9% | 0.71 | 1.29 |
-| 2027-05-21 | 156 | 64.2% | 33.0% | 2.57 | 0.98 |
-| 2027-06-17 | 183 | 63.2% | 35.2% | 0.93 | 0.96 |
-| 2027-07-16 | 212 | 62.8% | 37.5% | 2.55 | 1.31 |
-| 2027-08-20 | 247 | 61.9% | 39.9% | 1.6 | 1.56 |
-| 2027-09-17 | 275 | 61.5% | 41.7% | 3.35 | 0.83 |
-| 2027-11-19 | 338 | 61.2% | 45.7% | 0.39 | 1.69 |
-| 2027-12-17 | 366 | 61.2% | 47.5% | 1.01 | 0.72 |
+| 2026-12-18 | 1 | 163.9% | 7.0% | 0.58 | 0.99 |
+| 2026-12-21 | 4 | 95.2% | 8.0% | 0.51 | 0.71 |
+| 2026-12-23 | 6 | 88.4% | 9.1% | 0.73 | 1.9 |
+| 2026-12-24 | 7 | 84.6% | 9.3% | 0.67 | 1.14 |
+| 2026-12-28 | 11 | 71.4% | 9.9% | 0.42 | 1.07 |
+| 2026-12-30 | 13 | 71.8% | 10.9% | 0.49 | 2.6 |
+| 2026-12-31 | 14 | 72.9% | 11.4% | 0.72 | 0.95 |
+| 2027-01-08 | 22 | 69.0% | 13.6% | 0.48 | 0.79 |
+| 2027-01-15 | 29 | 67.6% | 15.2% | 0.58 | 0.8 |
+| 2027-01-22 | 36 | 64.9% | 16.3% | 0.92 | 1.09 |
+| 2027-01-29 | 43 | 65.1% | 17.8% | 0.72 | 0.72 |
+| 2027-02-19 | 64 | 63.6% | 21.2% | 0.72 | 0.4 |
+| 2027-03-19 | 92 | 63.3% | 25.2% | 0.63 | 0.8 |
+| 2027-04-16 | 120 | 63.1% | 28.6% | 0.38 | 1.3 |
+| 2027-05-21 | 155 | 61.9% | 31.9% | 0.93 | 1.03 |
+| 2027-06-17 | 182 | 60.5% | 34.0% | 0.65 | 0.96 |
+| 2027-07-16 | 211 | 60.7% | 36.4% | 0.55 | 1.32 |
+| 2027-08-20 | 246 | 60.3% | 38.9% | 8.17 | 1.57 |
+| 2027-09-17 | 274 | 59.4% | 40.4% | 0.64 | 0.85 |
+| 2027-11-19 | 337 | 59.4% | 44.6% | 1.98 | 1.62 |
+| 2027-12-17 | 365 | 59.2% | 46.2% | 3.06 | 0.72 |
+| 2028-01-21 | 400 | 59.2% | 48.3% | 0.74 | 0.74 |
 
 _Cboe delayed data. Open interest is as of the prior day's close (OCC updates it each morning). Implied move = at-the-money straddle mid price; one_sd_move = price x ATM IV x sqrt(days/365). Skew = OTM put IV minus OTM call IV (positive = paying up for downside protection). Odds are risk-neutral N(d2) from each strike's IV, not forecasts. Max pain = expiry price that minimizes total payout to option holders._
