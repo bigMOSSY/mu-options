@@ -1,6 +1,6 @@
 # MU options summary for 2026-12-24
 
-- Source: Cboe delayed quotes, as of 2026-12-24T13:00:00 (built 2026-12-25T02:42:23Z)
+- Source: Cboe delayed quotes, as of 2026-12-24T13:00:00 (built 2026-12-26T02:31:38Z)
 - MU close: 760.19 (-1.41% on the day; prior close 771.03)
 - IV30: 52.593 (change 0.0)
 - All expiries: put/call 0.57 by volume, 0.81 by open interest (522,350 calls / 296,279 puts traded)
